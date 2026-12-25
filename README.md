@@ -2,9 +2,9 @@
 ## About Me
 My name is Vorn Panhavy. My major is AI & Deta Science
 ## What I Learned
--Information literacy essentials
--Research Citation & Digital Ethics
--How AI Works: Understanding LLMs
+- Information literacy essentials
+- Research Citation & Digital Ethics
+- How AI Works: Understanding LLMs
 ## Tools I used
 - Zotero: saved and cited sources
 - Gemini / AI assistant: drafted outlines, explained concepts, and checked logic
