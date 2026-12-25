@@ -1,6 +1,6 @@
 # My Digital Literacy & AI Portfolio
 ## About Me
-My name is Vorn Panhavy. My major is AI & Deta Science
+My name is Vorn Panhavy. My major is AI & Data Science. I'm a freshman at CADT.
 ## What I Learned
 - Information literacy essentials
 - Research Citation & Digital Ethics
