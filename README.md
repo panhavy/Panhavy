@@ -11,4 +11,4 @@ My name is Vorn Panhavy. My major is AI & Data Science. I'm a freshman at CADT.
 - Microsoft Word / Markdown editor: compiled assignment notes and screenshots
 - GitHub: versioned and published portfolio files
 ## Contact
-[https://www.facebookin.com/in/your-profile](https://www.facebook.com/share/1NAm45WDRF/?mibextid=wwXIfr)
+[https://www.facebook.com/in/your-profile](https://www.facebook.com/share/1NAm45WDRF/?mibextid=wwXIfr)
